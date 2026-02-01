@@ -1,0 +1,10 @@
+<h2>Devices for Sale</h2>
+<ul>
+  {% for device in devices %}
+    <li>
+      {{ device.name }} - ${{ device.price }}
+      <a href="{% url 'buy_device' device.id %}">Buy Now</a>
+    </li>
+  {% endfor %}
+</ul>
+<a href="{% url 'dashboard' %}">View My Devices</a>
